@@ -1,2 +1,16 @@
 __pycache__/
 *.pyc
+
+# Nahrávky, logy a archívy
+jaganvr/recordings/
+recordings/
+jaganvr/logs/
+logs/
+archiv/
+*.mkv
+*.mp4
+*.log
+*.tar.gz
+*.bak
+.env
+*.secret

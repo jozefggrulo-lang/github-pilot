@@ -1,7 +1,7 @@
 import sys
 from onvif import ONVIFCamera
 
-CAMERA_IP = "192.168.1.108"
+CAMERA_IP = "192.168.1.88"
 CAMERA_PORT = 80  # Skús 80, prípadne 8080 alebo 8999 ak port 80 nefunguje
 USERNAME = "admin"
 PASSWORD = "heslo"  # Doplň reálne heslo
